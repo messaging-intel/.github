@@ -139,4 +139,4 @@ jobs:
   zed-package:
     if: ${{ inputs.require_zpkg }}
     needs: toml-contracts
-    uses: zed-pkg/zed-interfaces/.github/workflows/validate-zed-package.yml@92cd81792ee5751dde717172477efc22cd50d31b
+    uses: zed-pkg/zed-interfaces/.github/workflows/validate-zed-package.yml@281fc4fbf57a46c81ea224c59c1bddd7784b0719
